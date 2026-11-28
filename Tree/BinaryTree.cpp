@@ -8,8 +8,7 @@ class Node {
 public:
     int data;       // root Node = data
     Node* left;     // Stores Add of left child
-    Node* left;     // Stores Add of right child
-    Node* right;    
+    Node* right;    // Stores Add of right child
 // constructor
     Node(int val) {
         data = val;
@@ -37,6 +36,8 @@ Node* buildTree(vector<int> preorder){
 
     return root;
 }
+
+
 int main(){
     vector<int> preorder = {1, 2, -1, -1, 3, 4, -1, -1, 5, -1, -1};
 
