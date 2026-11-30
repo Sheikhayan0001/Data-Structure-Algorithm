@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <vector>
 using namespace std;
@@ -38,10 +37,10 @@ void quickSort(vector<int>& arr, int low, int high)
         // Find pivot's correct position
         int pivotIndex = partition(arr, low, high);
 
-        // Sort left part
+        // Sort left part - recursively 
         quickSort(arr, low, pivotIndex - 1);
 
-        // Sort right part
+        // Sort right part - recursively             
         quickSort(arr, pivotIndex + 1, high);
     }
 }
